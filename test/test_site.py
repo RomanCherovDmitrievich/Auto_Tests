@@ -1,11 +1,12 @@
+from requests import options
 from selenium.webdriver.common.by import By
 import time
-
 from pages import homepage
 from pages.homepage import HomePage
 from pages.product import ProductPage
 
-def test_simple_browser(browser):
+def test_open_s6(browser):
+
     homepage = HomePage(browser)
     homepage.open()
     homepage.click_galaxy_s6()
